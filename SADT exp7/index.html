@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zepto - Grocery Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Zepto</h1>
+                </div>
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Deliver to Mumbai, 400001</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for products...">
+                </div>
+                <div class="header-actions">
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Reorder Section -->
+            <section class="reorder-section">
+                <div class="section-header">
+                    <h2>Reorder Your Last Items</h2>
+                    <button class="view-all-btn">View All</button>
+                </div>
+                <div class="reorder-items">
+                    <div class="reorder-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=150&h=150&fit=crop&crop=center" alt="Fresh Apples">
+                        </div>
+                        <div class="item-details">
+                            <h3>Fresh Apples</h3>
+                            <p>1 kg</p>
+                            <div class="price">₹120</div>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                    <div class="reorder-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=150&h=150&fit=crop&crop=center" alt="Whole Wheat Bread">
+                        </div>
+                        <div class="item-details">
+                            <h3>Whole Wheat Bread</h3>
+                            <p>500g</p>
+                            <div class="price">₹45</div>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                    <div class="reorder-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=150&h=150&fit=crop&crop=center" alt="Fresh Milk">
+                        </div>
+                        <div class="item-details">
+                            <h3>Fresh Milk</h3>
+                            <p>1L</p>
+                            <div class="price">₹60</div>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                    <div class="reorder-item">
+                        <div class="item-image">
+                            <img src="https://images.unsplash.com/photo-1518569656558-1f25e7d4b71e?w=150&h=150&fit=crop&crop=center" alt="Farm Fresh Eggs">
+                        </div>
+                        <div class="item-details">
+                            <h3>Farm Fresh Eggs</h3>
+                            <p>12 pieces</p>
+                            <div class="price">₹80</div>
+                        </div>
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories Section -->
+            <section class="categories-section">
+                <div class="section-header">
+                    <h2>Shop by Category</h2>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <h3>Fruits & Vegetables</h3>
+                        <p>Fresh produce</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-drumstick-bite"></i>
+                        </div>
+                        <h3>Meat & Seafood</h3>
+                        <p>Fresh cuts</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-bread-slice"></i>
+                        </div>
+                        <h3>Bakery</h3>
+                        <p>Fresh breads</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-wine-bottle"></i>
+                        </div>
+                        <h3>Beverages</h3>
+                        <p>Drinks & juices</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-ice-cream"></i>
+                        </div>
+                        <h3>Dairy & Eggs</h3>
+                        <p>Fresh dairy</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-cookie-bite"></i>
+                        </div>
+                        <h3>Snacks</h3>
+                        <p>Chips & munchies</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Home & Personal</h3>
+                        <p>Essentials</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-baby"></i>
+                        </div>
+                        <h3>Baby Care</h3>
+                        <p>Baby essentials</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Deals Section -->
+            <section class="deals-section">
+                <div class="section-header">
+                    <h2>Today's Deals</h2>
+                    <button class="view-all-btn">View All</button>
+                </div>
+                <div class="deals-grid">
+                    <div class="deal-card">
+                        <div class="deal-badge">50% OFF</div>
+                        <div class="deal-image">
+                            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300&h=200&fit=crop&crop=center" alt="Fresh Vegetables Combo">
+                        </div>
+                        <div class="deal-content">
+                            <h3>Fresh Vegetables Combo</h3>
+                            <p>Mix of seasonal vegetables</p>
+                            <div class="deal-price">
+                                <span class="original-price">₹200</span>
+                                <span class="sale-price">₹100</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="deal-card">
+                        <div class="deal-badge">30% OFF</div>
+                        <div class="deal-image">
+                            <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=300&h=200&fit=crop&crop=center" alt="Dairy Essentials Pack">
+                        </div>
+                        <div class="deal-content">
+                            <h3>Dairy Essentials Pack</h3>
+                            <p>Milk, cheese, and yogurt</p>
+                            <div class="deal-price">
+                                <span class="original-price">₹300</span>
+                                <span class="sale-price">₹210</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Checkout Button -->
+    <div class="checkout-section">
+        <div class="container">
+            <div class="checkout-content">
+                <div class="cart-summary">
+                    <span class="item-count">0 items</span>
+                    <span class="total-price">₹0</span>
+                </div>
+                <button class="checkout-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <div class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-search"></i>
+            <span>Search</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
